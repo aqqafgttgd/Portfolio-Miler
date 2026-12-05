@@ -1,0 +1,185 @@
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f3effa;
+    color: #333;
+}
+
+header {
+    background-color: #301050;
+    color: white;
+    text-align: center;
+    padding: 35px;
+}
+
+header h1 {
+    font-size: 35px;
+    margin-bottom: 10px;
+}
+
+nav {
+    background-color: #7030a0;
+    text-align: center;
+    padding: 15px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 15px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #e0b3ff;
+}
+
+.inicio {
+    background-color: white;
+    max-width: 900px;
+    margin: 50px auto;
+    padding: 40px;
+    text-align: center;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(48, 16, 80, 0.12);
+}
+
+.inicio h2 {
+    color: #7030a0;
+    margin-bottom: 25px;
+}
+
+.inicio p {
+    font-size: 17px;
+    line-height: 1.8;
+    margin-bottom: 15px;
+}
+
+.botao {
+    display: inline-block;
+    background-color: #7030a0;
+    color: white;
+    padding: 12px 20px;
+    margin-top: 20px;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+.botao:hover {
+    background-color: #301050;
+}
+
+footer {
+    background-color: #301050;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+/* Estilo da tabela de habilidades */
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 25px 0;
+    background-color: white;
+}
+
+th, td {
+    border: 1px solid #7030a0;
+    padding: 15px;
+    text-align: center;
+}
+
+th {
+    background-color: #7030a0;
+    color: white;
+}
+
+tr:nth-child(even) {
+    background-color: #f3effa;
+}
+
+.inicio h2 {
+    margin-top: 25px;
+    margin-bottom: 20px;
+}
+
+/* Estilo da página de projectos */
+
+.projeto {
+    background-color: #f3effa;
+    padding: 25px;
+    margin: 20px 0;
+    border-left: 5px solid #7030a0;
+    border-radius: 6px;
+    text-align: left;
+}
+
+.projeto h3 {
+    color: #7030a0;
+    margin-bottom: 15px;
+}
+
+.projeto p {
+    line-height: 1.8;
+}
+
+hr {
+    border: none;
+    border-top: 1px solid #d6c2e8;
+    margin: 20px 0;
+}
+
+/* Estilo do formulário de contacto */
+
+form {
+    display: flex;
+    flex-direction: column;
+    text-align: left;
+    gap: 12px;
+    margin: 25px 0;
+}
+
+input, textarea {
+    padding: 12px;
+    border: 1px solid #b99bd4;
+    border-radius: 5px;
+    font-family: Arial, sans-serif;
+    font-size: 15px;
+}
+
+form button {
+    background-color: #7030a0;
+    color: white;
+    padding: 13px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+form button:hover {
+    background-color: #301050;
+}
+
+.inicio > p a {
+    color: #7030a0;
+    text-decoration: none;
+    font-weight: bold;
+}
+.inicio img {
+    width: 180px;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 50%;
+    display: block;
+    margin: 20px auto;
+}
